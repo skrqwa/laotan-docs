@@ -1,0 +1,229 @@
+/* ==========================================================================
+   老坛Lab · 公开资料库 — 石纸冷白 × 冰川靛蓝 × 朱印琥珀
+   ========================================================================== */
+
+:root {
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --lt-font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+
+  /* 冰川靛蓝主强调 */
+  --vp-c-brand-1: #1E56A0;
+  --vp-c-brand-2: #174582;
+  --vp-c-brand-3: #2867BA;
+  --vp-c-brand-soft: rgba(30, 86, 160, 0.09);
+
+  /* 朱印琥珀（克制用于最新角标与重点标识） */
+  --lt-accent-warm: #C85A32;
+  --lt-accent-warm-soft: rgba(200, 90, 50, 0.10);
+  --lt-accent-warm-border: rgba(200, 90, 50, 0.28);
+
+  /* 纸面层次 */
+  --vp-c-bg: #F7F8FA;
+  --vp-c-bg-alt: #F0F3F7;
+  --vp-c-bg-elv: #FFFFFF;
+  --vp-c-bg-soft: #EEF2F7;
+
+  --vp-c-border: #DFE4EC;
+  --vp-c-divider: #E5E9F0;
+  --vp-c-gutter: #E5E9F0;
+
+  --vp-c-text-1: #121820;
+  --vp-c-text-2: #4A5568;
+  --vp-c-text-3: #7A8699;
+
+  --lt-card-bg: #FFFFFF;
+  --lt-card-border: #E2E7EF;
+  --lt-card-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px -12px rgba(16, 24, 40, 0.08);
+  --lt-card-shadow-hover: 0 4px 12px rgba(30, 86, 160, 0.08), 0 18px 34px -16px rgba(16, 24, 40, 0.14);
+
+  /* Tip 容器走冰川靛蓝 */
+  --vp-custom-block-tip-border: rgba(30, 86, 160, 0.28);
+  --vp-custom-block-tip-text: #1A365D;
+  --vp-custom-block-tip-bg: #EFF5FC;
+  --vp-custom-block-tip-code-bg: rgba(30, 86, 160, 0.10);
+
+  /* 代码块中文复制文案 */
+  --vp-code-copy-code-hover-bg: rgba(30, 86, 160, 0.08);
+}
+
+.dark {
+  --vp-c-brand-1: #6BA6F7;
+  --vp-c-brand-2: #8BB9F9;
+  --vp-c-brand-3: #4E8FE8;
+  --vp-c-brand-soft: rgba(107, 166, 247, 0.14);
+
+  --lt-accent-warm: #E8825C;
+  --lt-accent-warm-soft: rgba(232, 130, 92, 0.15);
+  --lt-accent-warm-border: rgba(232, 130, 92, 0.35);
+
+  --vp-c-bg: #0E1217;
+  --vp-c-bg-alt: #131820;
+  --vp-c-bg-elv: #171D26;
+  --vp-c-bg-soft: #1A212C;
+
+  --vp-c-border: #252E3C;
+  --vp-c-divider: #202834;
+  --vp-c-gutter: #202834;
+
+  --vp-c-text-1: #EDF2F7;
+  --vp-c-text-2: #A0AEC0;
+  --vp-c-text-3: #718096;
+
+  --lt-card-bg: #151B23;
+  --lt-card-border: #242D3B;
+  --lt-card-shadow: 0 2px 6px rgba(0, 0, 0, 0.32), 0 12px 28px -14px rgba(0, 0, 0, 0.55);
+  --lt-card-shadow-hover: 0 6px 18px rgba(0, 0, 0, 0.45), 0 18px 36px -14px rgba(107, 166, 247, 0.14);
+
+  --vp-custom-block-tip-border: rgba(107, 166, 247, 0.30);
+  --vp-custom-block-tip-text: #D7E6FB;
+  --vp-custom-block-tip-bg: rgba(30, 86, 160, 0.18);
+  --vp-custom-block-tip-code-bg: rgba(107, 166, 247, 0.16);
+}
+
+/* 顶部导航栏玻璃化精修 */
+.VPNavBar {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.VPNavBarTitle .title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* 文档正文阅读质感优化 */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.78;
+}
+
+.vp-doc h1 {
+  font-family: var(--lt-font-serif);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2.5vw, 2.05rem);
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  margin-bottom: 1.1rem;
+}
+
+.vp-doc h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: 26px;
+  margin-top: 42px;
+}
+
+.vp-doc h3 {
+  font-weight: 600;
+  margin-top: 28px;
+}
+
+.vp-doc img {
+  display: block;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-border);
+  box-shadow: var(--lt-card-shadow);
+  margin: 18px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-border);
+}
+
+@media (max-width: 768px) {
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+.vp-doc th {
+  background-color: var(--vp-c-bg-soft);
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  text-align: left;
+}
+
+.vp-doc td,
+.vp-doc th {
+  border-color: var(--vp-c-divider);
+  padding: 10px 13px;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+.vp-doc .custom-block.tip {
+  border-radius: 10px;
+  border-left: 3.5px solid var(--vp-c-brand-1);
+  padding: 14px 18px;
+  margin: 20px 0;
+}
+
+.vp-doc .custom-block.tip .custom-block-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 6px;
+}
+
+.vp-doc div[class*="language-"] {
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-border);
+}
+
+/* 飞书双栏转换容器 */
+.vp-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+  align-items: start;
+}
+
+.vp-grid-col {
+  background: var(--lt-card-bg);
+  border: 1px solid var(--lt-card-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.vp-grid-col > :first-child {
+  margin-top: 0;
+}
+
+.vp-grid-col > :last-child {
+  margin-bottom: 0;
+}
+
+.vp-grid-col img {
+  margin: 0 auto;
+}
+
+@media (max-width: 720px) {
+  .vp-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 代码块复制按钮中文反馈 */
+.vp-doc [class*="language-"] > button.copy.copied::before,
+.vp-doc [class*="language-"] > button.copy:hover.copied::before {
+  content: "已复制";
+  width: auto;
+  padding: 0 8px;
+}

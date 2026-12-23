@@ -1,0 +1,15 @@
+{
+  "name": "laotan-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "老坛Lab · 粉丝公开资料库 — 视频配套手册、AI 一键配置 SOP 与提示词模板",
+  "scripts": {
+    "docs:dev": "vitepress dev docs --port 4173",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs --port 4173"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
